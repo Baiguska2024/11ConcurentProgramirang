@@ -1,0 +1,76 @@
+
+cdvboxuser@ubuntu:~$ ls
+ 1v.txt      dwayne.txt         Music      snap        Videos
+ Desktop    'ivan ivanov.txt'   MyFolder   stoqn      '*words*'
+ Documents   lurks.save         Pictures   Templates  '*words.txt*'
+ Downloads  'lvan ivanov.txt'   Public     v1.txt
+vboxuser@ubuntu:~$ cd Cocuments
+bash: cd: Cocuments: No such file or directory
+vboxuser@ubuntu:~$ Documets$ mkdir DawyneJohnson
+Documets$: command not found
+vboxuser@ubuntu:~$ Documets$ mkdir RusselCrow
+Documets$: command not found
+vboxuser@ubuntu:~$ Documets$ mkdir BradPit
+Documets$: command not found
+vboxuser@ubuntu:~$ Documets$ mkdir mkdir JonnyDepp
+Documets$: command not found
+vboxuser@ubuntu:~$ ls
+ 1v.txt      dwayne.txt         Music      snap        Videos
+ Desktop    'ivan ivanov.txt'   MyFolder   stoqn      '*words*'
+ Documents   lurks.save         Pictures   Templates  '*words.txt*'
+ Downloads  'lvan ivanov.txt'   Public     v1.txt
+vboxuser@ubuntu:~$ Documents$ cd BradPit
+Documents$: command not found
+vboxuser@ubuntu:~$ Documents/BradPit$ cat > FightClub
+bash: Documents/BradPit$: No such file or directory
+vboxuser@ubuntu:~$ Documents/BradPit$ cd --
+bash: Documents/BradPit$: No such file or directory
+vboxuser@ubuntu:~$ ls
+ 1v.txt      dwayne.txt        'lvan ivanov.txt'   Public      v1.txt
+ Desktop     FightClub          Music              snap        Videos
+ Documents  'ivan ivanov.txt'   MyFolder           stoqn      '*words*'
+ Downloads   lurks.save         Pictures           Templates  '*words.txt*'
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ Documets$ DayneJohnsom
+Documets$: command not found
+vboxuser@ubuntu:~/Documents$ cd DayneJohnson
+bash: cd: DayneJohnson: No such file or directory
+vboxuser@ubuntu:~/Documents$ Documents/DwayneJohnson$ Jumanji
+bash: Documents/DwayneJohnson$: No such file or directory
+vboxuser@ubuntu:~/Documents$ Documents/DwayneJohnson$ cat > Jumaji
+bash: Documents/DwayneJohnson$: No such file or directory
+vboxuser@ubuntu:~/Documents$ Documents/DwayneJohnson$ cd --
+bash: Documents/DwayneJohnson$: No such file or directory
+vboxuser@ubuntu:~/Documents$ cd Documents
+bash: cd: Documents: No such file or directory
+vboxuser@ubuntu:~/Documents$ ls
+Arduino  FightClub  Jumaji  RusselCrow
+vboxuser@ubuntu:~/Documents$ cd JonnyDepp
+bash: cd: JonnyDepp: No such file or directory
+vboxuser@ubuntu:~/Documents$ Documents/JonnyDepp$ cat > PiratesoThCarribian
+bash: Documents/JonnyDepp$: No such file or directory
+vboxuser@ubuntu:~/Documents$ Documents/JonnyDepp$ cd --
+bash: Documents/JonnyDepp$: No such file or directory
+vboxuser@ubuntu:~/Documents$ cd Documents
+bash: cd: Documents: No such file or directory
+vboxuser@ubuntu:~/Documents$ ls
+Arduino  FightClub  Jumaji  PiratesoThCarribian  RusselCrow
+vboxuser@ubuntu:~/Documents$ cd RusselCrow
+vboxuser@ubuntu:~/Documents/RusselCrow$ cat > Glzdiator
+I havent watched it nor can i find any interesting secenes.
+vboxuser@ubuntu:~/Documents/RusselCrow$ cd --
+cd--: command not found
+
+touch "26:11:25 Stoqn Stilianov"
+pwd
+cd
+vboxuser@ubuntu:~/Documents/RusselCrow$ ls
+Glzdiator
+vboxuser@ubuntu:~/Documents/RusselCrow$ cd --
+vboxuser@ubuntu:~$ ls
+ 1v.txt      Downloads   'ivan ivanov.txt'   Music      Public   Templates  '*words*'
+ Desktop     dwayne.txt   lurks.save         MyFolder   snap     v1.txt     '*words.txt*'
+ Documents   FightClub   'lvan ivanov.txt'   Pictures   stoqn    Videos
+vboxuser@ubuntu:~$ 
+
+
